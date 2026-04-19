@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozinha Pet Afetiva - Alimentação Natural</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="inicio">
+
+    <!-- 1° Header -->
+    <header>
+        <nav>
+            <div class="logo-container">
+                <div class="logo">Cozinha Pet _Afetiva</div>
+                <div class="logo-image"> <img src="img/logo.avif" alt=""></div>
+            </div>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <!-- 3° Seção: Apresentação -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Alimentação 100% <span class="highlight">Natural para o seu Pet</span></h1>
+            <p>Dar saúde ao seu cão ficou mais simples!
+            Quer migrar para a alimentação natural, mas não sabe por onde começar? Use nossa calculadora rápida: basta preencher a rotina do seu pet e a sua região para ter o orçamento imediato. Organize-se e mude a vida do seu melhor amigo hoje!</p>
+            <div class="hero-buttons">
+                <button id="btnOrcamento" class="btn btn-primary">Faça seu orçamento</button>
+            </div>
+        </div>
+        <div class="hero-image-placeholder">
+            <img src="img/dog1.jpg" alt="Apresentação da Cozinha Pet">
+        </div>
+    </section>
+
+    <!-- 2° Seção: Como Funciona -->
+    <section id="como-funciona">
+        <h2>Como funciona?</h2>
+        <div class="passos-grid">
+            <div class="passo-card">
+                <h3>1. Perfil do Pet</h3>
+                <p>Informe peso, idade e restrições. Criamos um perfil detalhado para entender as necessidades nutricionais específicas do seu melhor amigo.</p>
+            </div>
+            <div class="passo-card">
+                <h3>2. Validação Especializada</h3>
+                <p>Nossa especialista em Nutrição Pet valida cada dieta. Também reproduzimos fielmente cardápios prescritos por outros veterinários.</p>
+            </div>
+            <div class="passo-card">
+                <h3>3. Ingredientes Selecionados</h3>
+                <p>Usamos apenas ingredientes frescos, naturais e de alta qualidade. Sem conservantes ou corantes, direto da nossa cozinha para a tigela.</p>
+            </div>
+            <div class="passo-card">
+                <h3>4. Variedade de Proteínas</h3>
+                <p>Escolha entre opções de Boi, Frango, Porco ou Peixe. Em breve, teremos também a opção exclusiva de Cordeiro no nosso cardápio.</p>
+            </div>
+            <div class="passo-card">
+                <h3>5. Planejamento Flexível</h3>
+                <p>Você define a frequência! Planejamos as porções de forma semanal, quinzenal ou mensal, de acordo com o que for melhor para sua rotina.</p>
+            </div>
+            <div class="passo-card">
+                <h3>6. Entrega Fresquinha</h3>
+                <p>Produção semanal para garantir o frescor. Após a aprovação do orçamento, entregamos as porções prontas e organizadas direto na sua porta.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4° Seção: Mais sobre nós -->
+    <section>
+        <h2>Por que escolher a Cozinha Pet Afetiva?</h2>
+        <div class="diferenciais-grid">
+            <div class="diferencial-card">Ingredientes Naturais</div>
+            <div class="diferencial-card">Feito com Amor</div>
+            <div class="diferencial-card">Nutricionalmente Balanceado</div>
+            <div class="diferencial-card">Qualidade Premium</div>
+            <div class="diferencial-card">Sempre Fresco</div>
+            <div class="diferencial-card">Pets Mais Felizes</div>
+        </div>
+    </section>
+
+    <!-- 6° Seção: Footer -->
+    <footer id="contato">
+        <div class="footer-content">
+            <div>
+                <h3>Contato</h3>
+                <p><a href="https://api.whatsapp.com/send/?phone=5581981909940&text=gostaria+de+finalizar+o++meu+plano&type=phone_number&app_absent=0" target="_blank"><img src="img/whatsapp.png" alt="WhatsApp">WhatsApp</a></p>
+                <p>Email: contato@cozinhapet.com.br</p>
+            </div>
+            <div>
+                <h3>Redes Sociais</h3>
+                <a href="https://www.instagram.com/cozinhapetafetiva/" target="_blank"> <img src="img/instagram.png" alt="">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Orçamento -->
+    <div id="modalOrcamento" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Faça seu Orçamento</h2>
+
+            <form id="formOrcamento">
+                <!-- Passo 1: Tutor -->
+                <div class="step step-1 active">
+                    <h3>1. Informações do Tutor</h3>
+                    <input type="text" id="tutorNome" placeholder="Nome Completo" required>
+                    <input type="text" id="tutorCPF" placeholder="CPF (Apenas números)" required pattern="\d{11}" title="Digite os 11 dígitos do CPF">
+                    <input type="tel" id="tutorTelefone" placeholder="WhatsApp" required>
+                    <input type="email" id="tutorEmail" placeholder="E-mail (Opcional)">
+                    <input type="text" id="clienteBairro" list="listaBairros" placeholder="Bairro de Entrega (Selecione ou digite)" required autocomplete="off">
+                    <datalist id="listaBairros"></datalist>
+                    <button type="button" class="btn btn-primary next-step" style="width: 100%;">Próximo</button>
+                </div>
+
+                <!-- Passo 2: Pet -->
+                <div class="step step-2">
+                    <h3>2. Informações do Pet</h3>
+                    <input type="text" id="petNome" placeholder="Nome do Pet" required>
+                    <select id="petRaca" required>
+                        <option value="">Raça do Pet</option>
+                        <option value="SRD">SRD (Sem Raça Definida)</option>
+                        <option value="Pug">Pug</option>
+                        <option value="Shih Tzu">Shih Tzu</option>
+                        <option value="Golden Retriever">Golden Retriever</option>
+                        <option value="Outra">Outra Raça</option>
+                    </select>
+                    <input type="number" id="petIdade" placeholder="Idade (em anos, Ex: 3)" step="0.5" required>
+                    <input type="number" id="petPeso" placeholder="Peso em kg (Ex: 5.5)" step="0.1" required>
+                    <select id="petGenero">
+                        <option value="">Gênero (Opcional)</option>
+                        <option value="Macho">Macho</option>
+                        <option value="Fêmea">Fêmea</option>
+                    </select>
+                    <select id="petExperiencia">
+                        <option value="">Experiência com Alimentação Natural (Opcional)</option>
+                        <option value="Nenhuma">Nunca comeu</option>
+                        <option value="Já comeu">Já comeu / Come atualmente</option>
+                    </select>
+                    <div class="modal-buttons">
+                        <button type="button" class="btn btn-secondary prev-step">Voltar</button>
+                        <button type="button" class="btn btn-primary next-step">Próximo</button>
+                    </div>
+                </div>
+
+                <!-- Passo 3: Saúde -->
+                <div class="step step-3">
+                    <h3>3. Saúde do Pet</h3>
+                    <select id="petSaude" required>
+                        <option value="">Condições de saúde específicas?</option>
+                        <option value="Nenhuma">Nenhuma (Saudável)</option>
+                        <option value="Alergia">Alergia / Problemas de pele</option>
+                        <option value="Renal">Problema Renal</option>
+                        <option value="Gastro">Sensibilidade Gastrointestinal</option>
+                        <option value="Outra">Outra condição</option>
+                    </select>
+                    <select id="petStatusPeso" required>
+                        <option value="">Status de peso atual</option>
+                        <option value="Ideal">Peso Ideal</option>
+                        <option value="Abaixo">Abaixo do peso</option>
+                        <option value="Acima">Acima do peso (Sobrepeso/Obesidade)</option>
+                    </select>
+                    <div class="modal-buttons">
+                        <button type="button" class="btn btn-secondary prev-step">Voltar</button>
+                        <button type="button" class="btn btn-primary next-step">Próximo</button>
+                    </div>
+                </div>
+
+                <!-- Passo 4: Fechamento -->
+                <div class="step step-4">
+                    <h3>4. Fechamento do Pedido</h3>
+                    <select id="petVolume" required>
+                        <option value="">Dias do Pacote</option>
+                        <option value="7">Pacote de 7 dias</option>
+                        <option value="15">Pacote de 15 dias</option>
+                        <option value="30">Pacote de 30 dias</option>
+                    </select>
+                    <select id="qtdEntregas" required disabled>
+                        <option value="">Selecione primeiro os Dias do Pacote</option>
+                    </select>
+                    <input type="number" id="petRefeicoes" placeholder="Refeições por dia (Ex: 2)" required min="1" max="4">
+                    <select id="pagamentoForma" required>
+                        <option value="">Formas de Pagamentos</option>
+                        <option value="PIX">PIX (5% De desconto)</option>
+                        <option value="Cartão">Crédito (link de pagamento)</option>
+                    </select>
+                    <div class="modal-buttons">
+                        <button type="button" class="btn btn-secondary prev-step">Voltar</button>
+                        <button type="submit" class="btn btn-primary">Finalizar Orçamento</button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Tela de Resultado -->
+            <div id="resultadoOrcamento" style="display: none; text-align: center;">
+                <h3 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Orçamento Gerado!</h3>
+                <h2 id="resValor" style="font-size: 2rem; color: #333; margin-bottom: 10px;"></h2>
+                <p id="resAvisoConsulta" style="color: var(--secondary-color); font-size: 0.95rem; margin-bottom: 20px; display: none; font-weight: 500;">Inclusão de R$ 60,00 referente à Consulta Especializada.</p>
+                <a href="https://wa.me/5581981909940?text=gostaria%20de%20finalizar%20o%20%20meu%20plano" target="_blank" class="btn btn-primary" style="width: 100%; display: block; box-sizing: border-box;" onclick="closeModal()">Concluir e entrar em contato</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
